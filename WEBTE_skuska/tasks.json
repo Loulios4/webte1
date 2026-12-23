@@ -1,0 +1,82 @@
+[
+  {
+    "id": "n1", "category": "numbers", "start": "8-3=3",
+    "solutions": ["0+3=3", "8-3=5", "8-5=3"],
+    "hint": "Skús z jednej trojky urobiť päťku. Dá sa zmeniť aj znamienko."
+  },
+  {
+    "id": "n2", "category": "numbers", "start": "6+3=6",
+    "solutions": ["6+3=9", "5+3=8"],
+    "hint": "Uprav výsledok. Zápalku na to nájdeš v jednej zo šestiek."
+  },
+  {
+    "id": "n3", "category": "numbers", "start": "9-2=5",
+    "solutions": ["3+2=5"],
+    "hint": "Z deviatky vezmi ľavú zvislú zápalku. Polož ju cez mínus."
+  },
+  {
+    "id": "n4", "category": "numbers", "start": "5+5=8",
+    "solutions": ["3+5=8", "5+3=8"],
+    "hint": "Výsledok je správny. Zmeň jednu z pätiek."
+  },
+  {
+    "id": "n5", "category": "numbers", "start": "6-2=7",
+    "solutions": ["5+2=7", "9-2=7"],
+    "hint": "Začni ľavou dolnou zápalkou v šestke."
+  },
+  {
+    "id": "r1", "category": "roman", "start": "VI+I=V",
+    "solutions": ["IV+I=V", "V+I=VI"],
+    "hint": "Zápalka pred V uberá jednotku, za V ju pridáva."
+  },
+  {
+    "id": "r2", "category": "roman", "start": "IV+III=IX",
+    "solutions": ["VI+III=IX"],
+    "hint": "Zmeň poradie znakov v prvom čísle."
+  },
+  {
+    "id": "r3", "category": "roman", "start": "VII-I=IV",
+    "solutions": ["VI-II=IV", "VII-I=VI", "VII-II=V"],
+    "hint": "Skús od siedmich odčítať dva alebo uprav výsledok."
+  },
+  {
+    "id": "r4", "category": "roman", "start": "IX+II=IX",
+    "solutions": ["IX+II=XI"],
+    "hint": "Deväť a dva je jedenásť. Presuň I na druhú stranu posledného X."
+  },
+  {
+    "id": "r5", "category": "roman", "start": "XI-V=IV",
+    "solutions": ["IX-V=IV", "X-VI=IV", "XI-V=VI", "XI-VI=V"],
+    "hint": "Ak chceš ponechať výsledok IV, skús zmenšiť prvé číslo."
+  },
+  {
+    "id": "l1", "category": "logic", "title": "Otoč šípku doľava",
+    "hint": "Tri vodorovné zápalky nechaj na mieste. Presuň oba šikmé konce.",
+    "start": [[-1,0,0],[0,0,0],[1,0,0],[1.146,-0.354,45],[1.146,0.354,135]],
+    "solutions": [[[-1,0,0],[0,0,0],[1,0,0],[-1.146,-0.354,135],[-1.146,0.354,45]]]
+  },
+  {
+    "id": "l2", "category": "logic", "title": "Postav dom so strechou hore",
+    "hint": "Štvorec tvorí steny domu. Dve šikmé zápalky patria nad štvorec.",
+    "start": [[-0.5,0,90],[0.5,0,90],[0,-0.5,0],[0,0.5,0],[-0.25,0.933,60],[0.25,0.933,120]],
+    "solutions": [[[-0.5,0,90],[0.5,0,90],[0,-0.5,0],[0,0.5,0],[-0.25,-0.933,120],[0.25,-0.933,60]]]
+  },
+  {
+    "id": "l3", "category": "logic", "title": "Vytvor dva rovnaké trojuholníky",
+    "hint": "Dokonči trojuholník vpravo. Oba majú mať vrchol hore.",
+    "start": [[-1,0.433,0],[-1.25,0,120],[-0.75,0,60],[1,0.433,0],[0.75,0,120],[0,-0.86,0]],
+    "solutions": [[[-1,0.433,0],[-1.25,0,120],[-0.75,0,60],[1,0.433,0],[0.75,0,120],[1.25,0,60]]]
+  },
+  {
+    "id": "l4", "category": "logic", "title": "Uzavri oba štvorce",
+    "hint": "Dve zápalky v strede otoč zvislo a doplň chýbajúce strany.",
+    "start": [[-1.6,0,90],[-1.1,-0.5,0],[-1.1,0.5,0],[1.6,0,90],[1.1,-0.5,0],[1.1,0.5,0],[0,-0.22,0],[0,0.22,0]],
+    "solutions": [[[-1.6,0,90],[-1.1,-0.5,0],[-1.1,0.5,0],[1.6,0,90],[1.1,-0.5,0],[1.1,0.5,0],[-0.6,0,90],[0.6,0,90]]]
+  },
+  {
+    "id": "l5", "category": "logic", "title": "Otoč pohár hore dnom",
+    "hint": "Bočné steny nechaj na mieste. Dno presuň nad ne.",
+    "start": [[-0.5,0,90],[0.5,0,90],[0,0.5,0]],
+    "solutions": [[[-0.5,0,90],[0.5,0,90],[0,-0.5,0]]]
+  }
+]

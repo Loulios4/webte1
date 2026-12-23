@@ -8,6 +8,17 @@
 
 Web slúži na správu osobných úloh. Po otvorení sa zo školského servera načíta zoznam pre login `xivanenko`. V hlavičke sa dá zadať aj iný študentský login. Úlohy sa dajú pridávať, upravovať, dokončiť, znova otvoriť alebo odstrániť. V zozname sa dajú vyhľadať podľa názvu, filtrovať podľa stavu a zoradiť podľa začiatku alebo konca. Kalendár zobrazuje tie isté úlohy podľa mesiaca, týždňa alebo dňa. Pri vybranom dni sa dá pridať nová úloha s predvyplneným dátumom.
 
+## Spustenie
+
+Na spustenie treba Node.js a npm. Projekt bol otestovaný s Node.js 26. V priečinku so súborom `package.json` spusti:
+
+```sh
+npm ci
+npm run dev
+```
+
+V prehliadači otvor adresu vypísanú v termináli. Príkaz `npm run build` pripraví do priečinka `dist/` súbory na nahratie na školský server.
+
 ## Zdroje
 
 - Úlohy sa načítavajú a ukladajú cez Fetch API. [Dokumentácia školského REST API](https://wt1zadanie.iolab.sk/docs)
